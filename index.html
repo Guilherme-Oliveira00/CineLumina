@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      CineLumina - Encontre seu próximo filme
+    </title>
+
+    <link rel="stylesheet" href="src/css/reset.css" />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <link rel="stylesheet" href="src/css/animations.css" />
+    <link rel="stylesheet" href="src/css/responsivo.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+
+    <main class="container">
+      <div class="main-content">
+        <header class="brand-header">
+          <div class="container-logo">
+            <img
+              src="src/images/botflix-robot.jpg"
+              alt="Logo do aplicativo"
+              class="robot-image"
+            />
+            <h1 class="brand-title">CineLumina</h1>
+          </div>
+
+          <p class="brand-subtitle">
+            Pesquise e descubra detalhes dos seus filmes favoritos
+          </p>
+        </header>
+
+        <div class="search-card">
+          <div class="search-content">
+            <div class="input-container">
+              <textarea
+                id="mood-input"
+                rows="1"
+                placeholder="Digite o nome de um filme (ex: Matrix, Hereditário)..."
+                class="mood-input"
+              ></textarea>
+            </div>
+
+            <div class="examples">
+              <p class="examples-title">Sugestões para testar:</p>
+              <ul class="examples-list">
+                <li>• Matrix</li>
+                <li>• Hereditário</li>
+                <li>• Invocação do Mal</li>
+              </ul>
+            </div>
+
+            <button id="search-button" class="search-button">
+              <span class="play-icon">▶</span>
+              Buscar Filmes
+            </button>
+          </div>
+        </div>
+
+        <div id="results">
+          <h2>Resultados da busca</h2>
+          <div id="movies-grid" class="movies-grid">
+            <!-- O JavaScript vai criar os cards aqui dentro -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="src/js/index.js"></script>
+  </body>
+</html>
