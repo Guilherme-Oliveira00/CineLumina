@@ -1,0 +1,21 @@
+@media (max-width: 600px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .brand-title {
+        font-size: 1.7rem;
+    }
+
+    .search-card {
+        padding: 16px;
+    }
+
+    .movies-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-card img {
+        height: 420px;
+    }
+}

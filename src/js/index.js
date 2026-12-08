@@ -69,3 +69,10 @@ const buscarFilmes = async () => {
 botaoBuscar.addEventListener("click", () => {
     buscarFilmes();
 });
+
+inputHumor.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") {
+        event.preventDefault();
+        buscarFilmes();
+    }
+});
