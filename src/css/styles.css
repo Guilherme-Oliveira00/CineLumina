@@ -37,6 +37,7 @@ body {
     font-size: 2.3rem;
     font-weight: 800;
     background: linear-gradient(90deg, #0284c7, #0ea5e9);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -189,6 +190,7 @@ body {
     font-size: 0.85rem;
     padding-bottom: 16px;
     display: -webkit-box;
+    line-clamp: 4;
     -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;

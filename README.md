@@ -2,7 +2,7 @@
 
 Aplicação web feita com HTML5, CSS3 e JavaScript puro que busca filmes a partir de gêneros ou palavras de clima/humor usando a API do **The Movie Database (TMDB)**, sorteia páginas para variar os resultados e exibe nota, sinopse e onde assistir no Brasil.
 
-🔗 **Acesse o projeto online:** [https://guilherme-oliveira00.github.io/cinelumina/](https://guilherme-oliveira00.github.io/cinelumina/)
+🔗 **Acesse o projeto online:** [https://guilherme-oliveira00.github.io/CineLumina/](https://guilherme-oliveira00.github.io/CineLumina/)
 
 ## Funcionalidades
 
